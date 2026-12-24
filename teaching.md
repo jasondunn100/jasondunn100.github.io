@@ -23,6 +23,19 @@ title: Teaching | Jason Dunn
     </details>
   </div>
 
+* **EC202: Intermediate Macroeconomic Analysis** (TA for Prof. Franco)<br>Department of Economics, Fall 2026
+  <div style="margin-top: 5px;">
+    <a href="assets/Dunn_EC202_Ratings.pdf" target="_blank" class="paper-btn">Evaluations</a>
+    <details style="margin-top: 4px;">
+      <summary style="cursor: pointer; color: #4A148C; font-weight: bold;">
+        Course Description
+      </summary>
+      <div style="margin-top: 5px; font-style: italic; font-size: 0.95em;">
+        This course addresses key questions in the field of macroeconomics, such as: What determines the business cycle, that is, the ups and downs of the economy? What is money used for? How are inflation and unemployment affected by policy actions of the Federal Reserve? What is “government stimulus” and how does it affect economic activity? What are the consequences of government deficits? Why do financial crises occur? To answer these questions, we will use the tools, techniques and models commonly used by macroeconomists. A broad goal of the course is to foster the ability to understand current macroeconomic issues and debates.
+      </div>
+    </details>
+  </div>
+
 </div>
 
 ### Colby College
